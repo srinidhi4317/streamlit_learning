@@ -4,33 +4,31 @@ A hands-on repository documenting my journey of learning **Streamlit** with Pyth
 
 ## Progress
 
-- [x] Lesson 1 — Introduction and running a Streamlit app
-- [x] Lesson 2 — Text elements and messages
-- [x] Lesson 3 — Buttons and conditional actions
-- [x] Lesson 4 — Input widgets
-- [x] Lesson 5 — Selection widgets
-- [x] Lesson 6 — Layouts and navigation widgets
-- [x] Lesson 7 — Multipage navigation
-- [x] Lesson 8 — Data display (write, dataframe, table, metric and JSON)
-- [x] Lesson 9 — Charts and visualization (line, bar, area, scatter, Matplotlib and Plotly)
-- [ ] Lesson 10 — Session state and dynamic updates
-- [ ] Lesson 11 — Forms and callbacks
-- [ ] Lesson 12 — File upload and download
-- [ ] Lesson 13 — Multipage apps and navigation
+- [x] [Lesson 1 — Introduction and running a Streamlit app](beginner/lesson1_introduction.py)
+- [x] [Lesson 2 — Text elements and messages](beginner/lesson2_text_elements.py)
+- [x] [Lesson 3 — Buttons and conditional actions](beginner/lesson3_buttons.py)
+- [x] [Lesson 4 — Input widgets](beginner/lesson4_input_widgets.py)
+- [x] [Lesson 5 — Selection widgets](beginner/lesson5_selection_widgets.py)
+- [x] [Lesson 6 — Layouts and navigation widgets](beginner/lesson6_layouts_and_navigation.py) · [Notes](notes/lesson6_layouts_and_navigation.md)
+- [x] [Lesson 7 — Multipage navigation](beginner/lesson7_multipage_navigation.py) · [Notes](notes/lesson7_multipage_navigation.md)
+- [x] [Lesson 8 — Data display](beginner/lesson8_data_display.py) · [Notes](notes/lesson8_data_display.md)
+- [x] [Lesson 9 — Charts and visualization](beginner/lesson9_charts_and_visualization.py) · [Notes](notes/lesson9_charts_and_visualization.md)
+- [ ] Lesson 10 — Interactive data display (editable tables, column configuration and status indicators)
+- [ ] Lesson 11 — Session state and dynamic updates
+- [ ] Lesson 12 — Forms and callbacks
+- [ ] Lesson 13 — File upload and download
 - [ ] Lesson 14 — Input validation and error handling
-- [ ] Lesson 15 — Custom CSS
-- [ ] Lesson 16 — Custom CSS
-- [ ] Lesson 17 — Database connection
-- [ ] Lesson 18 — APIs and external services
-- [ ] Lesson 19 — AI/LLM integration
-- [ ] Lesson 20 — Caching, performance and deployment
-- [ ] Lesson 21 — Build a complete app
-- [ ] Lesson 22 — Understand and extend CareerPilot-lite
-- [ ] Lesson 23 — Testing, debugging and deployment
+- [ ] Lesson 15 — Custom CSS and app styling
+- [ ] Lesson 16 — Database connection
+- [ ] Lesson 17 — APIs and external services
+- [ ] Lesson 18 — AI/LLM integration
+- [ ] Lesson 19 — Caching, performance and deployment
+- [ ] Lesson 20 — Build a complete app
+- [ ] Lesson 21 — Understand and extend CareerPilot-lite
 
 ## Run a lesson
 
-Open a terminal in the repository folder, activate your virtual environment if you use one, and run:
+Open a terminal in the repository folder and run:
 
 ```bash
 streamlit run beginner/lesson1_introduction.py
@@ -40,7 +38,7 @@ Stop the app with **Ctrl+C** in the terminal.
 
 ## Folder structure
 
-- `beginner/` — Practical code for completed beginner lessons.
-- `notes/` — Explanations and revision notes.
+- `beginner/` — Practical code for each lesson.
+- `notes/` — Separate explanation and revision notes for each lesson.
 
 This repository will be updated as I complete more lessons.
