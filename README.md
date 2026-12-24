@@ -9,16 +9,16 @@ A hands-on repository documenting my journey of learning **Streamlit** with Pyth
 - [x] Lesson 3 — Buttons and conditional actions
 - [x] Lesson 4 — Input widgets
 - [x] Lesson 5 — Selection widgets
-- [ ] Lesson 6 — Layouts
-- [ ] Lesson 7 — Sidebar
-- [ ] Lesson 8 — Tabs and expanders
-- [ ] Lesson 9 — Displaying tables and dataframes
-- [ ] Lesson 10 — Metrics and charts
-- [ ] Lesson 11 — Session state
-- [ ] Lesson 12 — Forms and callbacks
-- [ ] Lesson 13 — File upload and download
-- [ ] Lesson 14 — Multipage apps
-- [ ] Lesson 15 — Input validation and error handling
+- [x] Lesson 6 — Layouts and navigation widgets
+- [x] Lesson 7 — Multipage navigation
+- [x] Lesson 8 — Data display (write, dataframe, table, metric and JSON)
+- [x] Lesson 9 — Charts and visualization (line, bar, area, scatter, Matplotlib and Plotly)
+- [ ] Lesson 10 — Session state and dynamic updates
+- [ ] Lesson 11 — Forms and callbacks
+- [ ] Lesson 12 — File upload and download
+- [ ] Lesson 13 — Multipage apps and navigation
+- [ ] Lesson 14 — Input validation and error handling
+- [ ] Lesson 15 — Custom CSS
 - [ ] Lesson 16 — Custom CSS
 - [ ] Lesson 17 — Database connection
 - [ ] Lesson 18 — APIs and external services
