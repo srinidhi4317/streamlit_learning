@@ -13,8 +13,8 @@ A hands-on repository documenting my journey of learning **Streamlit** with Pyth
 - [x] [Lesson 7 — Multipage navigation](beginner/lesson7_multipage_navigation.py) · [Notes](notes/lesson7_multipage_navigation.md)
 - [x] [Lesson 8 — Data display](beginner/lesson8_data_display.py) · [Notes](notes/lesson8_data_display.md)
 - [x] [Lesson 9 — Charts and visualization](beginner/lesson9_charts_and_visualization.py) · [Notes](notes/lesson9_charts_and_visualization.md)
-- [ ] Lesson 10 — Interactive data display (editable tables, column configuration and status indicators)
-- [ ] Lesson 11 — Session state and dynamic updates
+- [x] [Lesson 10 — Interactive data display (editable tables, column configuration and status indicators)](beginner/lesson10_interactive_data_editing.py) · [Notes](notes/lesson10_interactive_data_editing.md)
+- [x] [Lesson 11 — Session state and dynamic updates](beginner/lesson11_session_state.py) · [Notes](notes/lesson11_session_state.md)
 - [x] [Lesson 12 — Forms and callbacks](beginner/lesson12_forms_and_callbacks.py) · [Notes](notes/lesson12_forms_and_callbacks.md)
 - [ ] Lesson 13 — File upload and download
 - [ ] Lesson 14 — Input validation and error handling
