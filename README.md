@@ -15,7 +15,7 @@ A hands-on repository documenting my journey of learning **Streamlit** with Pyth
 - [x] [Lesson 9 — Charts and visualization](beginner/lesson9_charts_and_visualization.py) · [Notes](notes/lesson9_charts_and_visualization.md)
 - [ ] Lesson 10 — Interactive data display (editable tables, column configuration and status indicators)
 - [ ] Lesson 11 — Session state and dynamic updates
-- [ ] Lesson 12 — Forms and callbacks
+- [x] [Lesson 12 — Forms and callbacks](beginner/lesson12_forms_and_callbacks.py) · [Notes](notes/lesson12_forms_and_callbacks.md)
 - [ ] Lesson 13 — File upload and download
 - [ ] Lesson 14 — Input validation and error handling
 - [ ] Lesson 15 — Custom CSS and app styling
